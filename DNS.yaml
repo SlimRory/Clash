@@ -44,3 +44,5 @@ dns:
     - "*.msftncsi.com"
     - "msftncsi.com"
     - "*.steamserver.net"
+    - "www.gstatic.com"
+    - "*.gstatic.com"
