@@ -2,10 +2,13 @@
 # 该列表为自己整理的全部需要代理的域名和IP
 
 
-# Apple消息推送服务
+# Apple  消息推送服务
 DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,push-apple.com.akadns.net
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+DOMAIN,gateway.push.apple.com
 
-# Google消息推送服务
+# Google 消息推送服务
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt1.mobile-gtalk.l.google.com
 DOMAIN,alt2-mtalk.google.com
