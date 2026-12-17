@@ -31,7 +31,7 @@ dns:
     "+.dl.playstation.net":
       - 119.29.29.29
       - 223.5.5.5
-    "+.geosite:cn":
+    "geosite:cn":
       - 119.29.29.29
       - 223.5.5.5
   proxy-server-nameserver:
