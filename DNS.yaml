@@ -1,3 +1,5 @@
+# 此规则专门对游戏机三巨头的NAT类型进行了优化，在保证Fakeip的同时能够成功检测出NAT类型，避免出现无法连接的情况。
+
 dns:
   enable: true
   ipv6: false
@@ -44,5 +46,18 @@ dns:
     - "*.msftncsi.com"
     - "msftncsi.com"
     - "*.steamserver.net"
-    - "www.gstatic.com"
-    - "*.gstatic.com"
+    # Nintendo Switch
+    - "+.nintendowifi.net"
+    - "+.nintendo.net"
+    # PlayStation (PS4 / PS5)
+    - "+.playstation.net"
+    - "+.playstation.com"
+    - "+.sonyentertainmentnetwork.com"
+    # Xbox
+    - "+.xboxlive.com"
+    - "+.xbox.com"
+    - "xbox.*.microsoft.com"
+    - "teredo.ipv6.microsoft.com"
+    # STUN
+    - "stun.*.*"
+    - "stun.*.*.*"
