@@ -58,6 +58,3 @@ dns:
     - "+.xbox.com"
     - "xbox.*.microsoft.com"
     - "teredo.ipv6.microsoft.com"
-    # STUN
-    - "stun.*.*"
-    - "stun.*.*.*"
